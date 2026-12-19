@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="292" viewBox="0 0 1000 292" fill="none">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1000" y2="292" gradientUnits="userSpaceOnUse"><stop stop-color="#F4F8FD"/><stop offset="1" stop-color="#F4F8FD"/></linearGradient>
+  <linearGradient id="blue" x1="0" y1="0" x2="1000" y2="292" gradientUnits="userSpaceOnUse"><stop stop-color="#087FE8"/><stop offset="1" stop-color="#65C7FF"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#607B96" stroke-opacity=".18"/></pattern>
+  <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <style>
+    .fg{fill:#10243A}.muted{fill:#607B96}.accent{fill:#087FE8}
+    .line{stroke:#607B96;stroke-opacity:.55} .blueLine{stroke:#087FE8}
+    .mono{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+    .sans{font-family:Inter,Arial,sans-serif}
+    @keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+    @keyframes drift{0%{transform:translateX(0)}100%{transform:translateX(34px)}}
+    @keyframes blink{0%,48%{opacity:1}50%,100%{opacity:0}}
+    .pulse{animation:pulse 2.4s ease-in-out infinite}
+    .blink{animation:blink 1.1s steps(2,end) infinite}
+  </style>
+</defs>
+<rect width="1000" height="292" rx="16" fill="url(#bg)"/>
+<text x="24" y="27" class="mono" fill="#087FE8" font-size="11" letter-spacing="2">TOOLS / LANGUAGES / PRACTICE</text><rect x="22" y="34" width="956" height="42" rx="7" fill="#087FE8" fill-opacity=".07" stroke="#607B96" stroke-opacity=".22"/>
+<text x="42" y="59" class="mono" fill="#087FE8" font-size="10" letter-spacing="1">LANGUAGES</text>
+<text x="280" y="59" class="sans fg" font-size="14">Go  ·  C++  ·  Python  ·  SQL  ·  TypeScript</text><rect x="22" y="85" width="956" height="42" rx="7" fill="#087FE8" fill-opacity=".025" stroke="#607B96" stroke-opacity=".22"/>
+<text x="42" y="110" class="mono" fill="#087FE8" font-size="10" letter-spacing="1">BACKEND</text>
+<text x="280" y="110" class="sans fg" font-size="14">gRPC  ·  FastAPI  ·  REST  ·  Microservices</text><rect x="22" y="136" width="956" height="42" rx="7" fill="#087FE8" fill-opacity=".07" stroke="#607B96" stroke-opacity=".22"/>
+<text x="42" y="161" class="mono" fill="#087FE8" font-size="10" letter-spacing="1">DATA & MESSAGING</text>
+<text x="280" y="161" class="sans fg" font-size="14">PostgreSQL  ·  Redis  ·  Kafka  ·  MongoDB  ·  MySQL</text><rect x="22" y="187" width="956" height="42" rx="7" fill="#087FE8" fill-opacity=".025" stroke="#607B96" stroke-opacity=".22"/>
+<text x="42" y="212" class="mono" fill="#087FE8" font-size="10" letter-spacing="1">INFRASTRUCTURE</text>
+<text x="280" y="212" class="sans fg" font-size="14">Docker  ·  Kubernetes  ·  Linux  ·  Git  ·  CI/CD</text><rect x="22" y="238" width="956" height="42" rx="7" fill="#087FE8" fill-opacity=".07" stroke="#607B96" stroke-opacity=".22"/>
+<text x="42" y="263" class="mono" fill="#087FE8" font-size="10" letter-spacing="1">ENGINEERING</text>
+<text x="280" y="263" class="sans fg" font-size="14">Concurrency  ·  Distributed Systems  ·  DSA  ·  System Design</text>
+</svg>
